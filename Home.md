@@ -1,7 +1,7 @@
 Welcome to the Microproyecto-MLOPS wiki!
 
 # MANUAL DE INSTALACIÓN 
-## 1. Descripción del proyecto
+## Descripción del proyecto
 
 Este documento describe el proceso de instalación y configuración del sistema compuesto por:
 * API Backend desarrollada en Python.
